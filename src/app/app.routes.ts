@@ -8,7 +8,7 @@ import { ConfirmationComponent } from './pages/confirmation/confirmation.compone
 
 export const routes: Routes = [
   { path: '', component: HomeComponent },
-  { path: 'bag', component: CartComponent },
+  { path: 'cart', component: CartComponent },
   { path: 'shipping', component: ShippingComponent },
   { path: 'payment', component: PaymentComponent },
   { path: 'confirmation', component: ConfirmationComponent },
